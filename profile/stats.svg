@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Pablo Garcia's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 4005, Total PRs: 1060, Total Issues: 710, Contributed to (last year): 12</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 4012, Total PRs: 1065, Total Issues: 714, Contributed to (last year): 12</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 92.15584881948578;
+        stroke-dashoffset: 92.15583495050156;
       }
     }
   
@@ -207,7 +207,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >710</text>
+      >714</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
